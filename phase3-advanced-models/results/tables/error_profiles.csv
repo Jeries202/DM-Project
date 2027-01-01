@@ -1,0 +1,5 @@
+result,recency_days,frequency,monetary,avg_gap_days,probability,future_revenue
+FN,162.0,1.0,211.4,156.0,0.3,310.52
+FP,58.0,2.0,664.54,64.0,0.54,0.0
+TN,171.0,1.0,213.29,163.0,0.29,0.0
+TP,36.0,4.0,1207.32,49.2,0.74,690.11

@@ -1,0 +1,9 @@
+method,setting,features,clusters,silhouette,davies_bouldin,calinski_harabasz,noise_%,smallest,largest_%
+K-Means,k=4,RFM,4,0.336,1.015,3524.541,0.0,738.0,35.153
+Hierarchical (Ward),k=4,RFM,4,0.274,1.106,2900.189,0.0,267.0,37.604
+Gaussian Mixture,k=4,RFM,4,0.174,1.744,2252.371,0.0,832.0,34.736
+K-Means,k=4,PCA of all,4,0.226,1.464,1320.276,0.0,758.0,31.73
+K-Means,k=5,RFM,5,0.318,0.989,3392.793,0.0,426.0,25.601
+Hierarchical (Ward),k=5,RFM,5,0.25,1.016,2730.276,0.0,267.0,33.071
+Gaussian Mixture,k=5,RFM,5,0.156,1.819,2020.555,0.0,436.0,34.736
+K-Means,k=5,PCA of all,5,0.211,1.543,1172.187,0.0,602.0,28.446

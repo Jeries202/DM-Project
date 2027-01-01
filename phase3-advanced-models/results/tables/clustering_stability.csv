@@ -1,0 +1,7 @@
+method,k,mean_ari,min_ari
+K-Means,4,0.959,0.882
+K-Means,5,0.921,0.728
+Hierarchical (Ward),4,0.43,0.252
+Hierarchical (Ward),5,0.426,0.251
+Gaussian Mixture,4,0.951,0.867
+Gaussian Mixture,5,0.967,0.852

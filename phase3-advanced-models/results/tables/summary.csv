@@ -1,0 +1,7 @@
+metric,value
+best_model_by_cv,Logistic Regression (all features)
+best_model_test_auc,0.7485
+rfm_baseline_test_auc,0.7366
+top_decile_repurchase_rate,0.961
+overall_repurchase_rate,0.569
+rules_at_phase1_thresholds,963

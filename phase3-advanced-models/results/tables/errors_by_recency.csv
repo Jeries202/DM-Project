@@ -1,0 +1,5 @@
+recency_days,customers,actual_rate,error_rate,missed_buyers,false_alarms
+0-30,934,0.751,0.241,31,194
+31-90,968,0.631,0.341,54,276
+91-180,877,0.462,0.355,170,141
+181+,585,0.338,0.354,163,44

@@ -1,0 +1,8 @@
+model,cv_auc_mean,cv_auc_std,train_fold_auc
+Majority class,0.5,0.0,0.5
+Logistic Regression (RFM only),0.7361,0.01,0.7366
+Logistic Regression (all features),0.7463,0.0106,0.7513
+Logistic Regression + PCA,0.7452,0.0105,0.7486
+Decision Tree,0.7339,0.0084,0.7585
+Random Forest,0.7449,0.0101,0.7667
+XGBoost,0.7454,0.0087,0.7607

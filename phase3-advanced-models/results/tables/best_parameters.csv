@@ -1,0 +1,8 @@
+model,best_parameters
+Majority class,{}
+Logistic Regression (RFM only),{'model__C': 0.0113}
+Logistic Regression (all features),{'model__C': 0.0379}
+Logistic Regression + PCA,"{'pca__n_components': 12, 'model__C': 0.1274}"
+Decision Tree,"{'model__min_samples_leaf': 200, 'model__max_depth': 5, 'model__criterion': 'entropy'}"
+Random Forest,"{'select__k': 'all', 'model__n_estimators': 400, 'model__min_samples_leaf': 25, 'model__max_features': 0.3, 'model__max_depth': 4}"
+XGBoost,"{'select__k': 'all', 'model__subsample': 1.0, 'model__reg_lambda': 10, 'model__n_estimators': 400, 'model__min_child_weight': 5, 'model__max_depth': 2, 'model__learning_rate': 0.01, 'model__colsample_bytree': 1.0}"

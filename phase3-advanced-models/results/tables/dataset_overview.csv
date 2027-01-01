@@ -1,0 +1,3 @@
+set,rows,customers,repurchase_rate,features
+train (4 snapshots),9469,2806,0.517,23
+test (later in time),3364,3364,0.569,23

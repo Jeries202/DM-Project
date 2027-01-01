@@ -1,0 +1,5 @@
+frequency,customers,actual_rate,error_rate,missed_buyers,false_alarms
+1 order,1375,0.377,0.385,369,160
+2-3,1081,0.582,0.378,49,360
+4-9,701,0.81,0.184,0,129
+10+,207,0.966,0.029,0,6
